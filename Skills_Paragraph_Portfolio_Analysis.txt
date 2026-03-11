@@ -1,0 +1,48 @@
+QUANTITATIVE & DIGITAL SKILLS — PROJECT 1: PORTFOLIO & INVESTMENT ANALYSIS
+===========================================================================
+
+SKILLS PARAGRAPH (for CV / Resume)
+------------------------------------
+
+Conducted a portfolio and investment analysis of two South Korean entertainment
+companies — HYBE Co., Ltd. (352820.KS) and JYP Entertainment (035900.KQ) —
+using weekly adjusted closing price data sourced from Yahoo Finance covering the
+period January 2025 to March 2026 (62 weekly observations). Built a structured
+Excel workbook with three analytical sheets: raw price data, weekly return
+calculations, and a summary statistics dashboard with dynamic charts. Applied
+core quantitative finance methods including calculation of weekly and annualised
+returns, standard deviation as a measure of risk, Sharpe Ratio for risk-adjusted
+performance evaluation, Pearson correlation and covariance to assess co-movement
+between assets, and mean-variance portfolio construction (50/50 equal-weight).
+Produced a one-page analytical synopsis in PDF format referencing the
+mean-variance framework from Berk & DeMarzo, Corporate Finance (Ch. 10-12).
+Demonstrated proficiency in Excel formula construction (AVERAGE, STDEV, CORREL,
+COVAR, MIN, MAX), financial data formatting, chart design, and structured
+presentation of quantitative results suitable for professional reporting.
+
+===========================================================================
+
+SKILLS KEYWORDS (for LinkedIn / ATS systems)
+---------------------------------------------
+
+Excel  |  Financial Modelling  |  Portfolio Analysis  |  Yahoo Finance
+Return Calculation  |  Risk & Volatility  |  Sharpe Ratio  |  Correlation
+Covariance  |  Mean-Variance Framework  |  Data Visualisation  |  PDF Reporting
+Equity Analysis  |  KRX / Korean Stock Market  |  Quantitative Finance
+
+===========================================================================
+
+PROJECT DETAILS
+---------------
+
+Companies    : HYBE Co., Ltd. (352820.KS) & JYP Entertainment (035900.KQ)
+Exchange     : Korea Exchange (KRX) — KOSPI & KOSDAQ
+Data Source  : Yahoo Finance (Adjusted Closing Prices)
+Period       : 3 January 2025 – 6 March 2026
+Frequency    : Weekly (Friday close)
+Currency     : Korean Won (KRW)
+Portfolio    : 50% HYBE / 50% JYP (equal-weight)
+Tools Used   : Microsoft Excel, Python (openpyxl, reportlab)
+Reference    : Berk & DeMarzo, Corporate Finance, 5th ed., Ch. 10-12
+
+===========================================================================
